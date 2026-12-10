@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-09T00:32:00.668398+00:00",
-  "heat_index": 60.3,
+  "timestamp": "2026-12-10T04:53:47.443777+00:00",
+  "heat_index": 60.4,
   "phase_probabilities": {
     "acceleration": 0.35,
     "peak_intensity": 0.35,
@@ -77,11 +77,11 @@
       }
     },
     "macro_constraint": {
-      "score": 38.4,
+      "score": 38.1,
       "weight": -0.2,
       "details": {
-        "10y_yield": 5.01,
-        "10y_2y_spread": 0.18,
+        "10y_yield": 4.92,
+        "10y_2y_spread": 0.14,
         "fed_funds_rate_pct": 4.0,
         "hy_credit_spread_bps": 310,
         "ig_credit_spread_bps": 85,
@@ -89,8 +89,8 @@
         "unemployment_pct": 4.1,
         "vix": 16.5,
         "power_cost_index": 115,
-        "rate_pressure": 60.2,
-        "curve_stress": 44.6,
+        "rate_pressure": 58.4,
+        "curve_stress": 45.8,
         "credit_pressure": 26.0,
         "inflation_pressure": 20.0,
         "power_pressure": 30
@@ -98,34 +98,38 @@
     }
   },
   "yield_curve": {
-    "date": "12/08/2026",
+    "date": "12/09/2026",
     "maturities": {
-      "1m": 4.29,
-      "2m": 4.36,
-      "3m": 4.37,
+      "1m": 4.3,
+      "2m": 4.35,
+      "3m": 4.38,
       "6m": 4.54,
-      "1y": 4.71,
-      "2y": 4.83,
-      "3y": 4.81,
-      "5y": 4.85,
-      "7y": 4.92,
-      "10y": 5.01,
-      "20y": 5.42,
-      "30y": 5.38
+      "1y": 4.7,
+      "2y": 4.78,
+      "3y": 4.74,
+      "5y": 4.78,
+      "7y": 4.84,
+      "10y": 4.92,
+      "20y": 5.35,
+      "30y": 5.31
     },
     "spreads": {
-      "10y_2y": 0.18,
-      "10y_3m": 0.64,
-      "30y_10y": 0.37
+      "10y_2y": 0.14,
+      "10y_3m": 0.54,
+      "30y_10y": 0.39
     },
     "yoy_comparison": {
-      "comparison_date": "12/08/2025",
-      "10y_change_bps": 84.0,
-      "2y_change_bps": 126.0,
-      "10y_2y_spread_prev": 0.6,
-      "10y_2y_spread_change": -0.42
+      "comparison_date": "12/09/2025",
+      "10y_change_bps": 74.0,
+      "2y_change_bps": 117.0,
+      "10y_2y_spread_prev": 0.57,
+      "10y_2y_spread_change": -0.43
     },
     "recent_trend_10y": [
+      {
+        "date": "12/09/2026",
+        "yield": 4.92
+      },
       {
         "date": "12/08/2026",
         "yield": 5.01
@@ -141,10 +145,6 @@
       {
         "date": "12/03/2026",
         "yield": 5.08
-      },
-      {
-        "date": "12/02/2026",
-        "yield": 5.07
       }
     ]
   },
@@ -287,7 +287,7 @@
     "Hyperscaler capex TTM $268B (+50% YoY) - unprecedented investment pace",
     "NVDA data center revenue $135B TTM (+73% YoY) - book-to-bill 1.4x",
     "Cloud growth 27% with 10ppt AI contribution - monetization pathway emerging",
-    "10Y yield at 5.01% - rates elevated but stable, not yet constraining tech investment"
+    "10Y yield at 4.92% - rates elevated but stable, not yet constraining tech investment"
   ],
   "stress_signals": [
     "Capex consuming 58% of operating cash flow on average - approaching sustainability limits",
